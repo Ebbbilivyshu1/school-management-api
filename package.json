@@ -1,0 +1,20 @@
+{
+  "name": "school-management-api",
+  "version": "1.0.0",
+  "description": "School Management APIs using Node.js, Express, and MySQL",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "author": "Vyshnavi",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "express-validator": "^7.3.2",
+    "mysql2": "^3.22.3",
+    "nodemon": "^3.1.14"
+  }
+}
